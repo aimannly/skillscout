@@ -86,14 +86,14 @@ skillscout verify .
 skillscout remove skill-name .
 ```
 
-エージェントごとの詳細な手順は [panduan-install.md](panduan-install.md) を参照してください。
+エージェントごとの詳細な手順は [instruction.ja.md](instruction.ja.md) を参照してください。
 
 ## プロジェクト構成
 
 ```text
 skillscout/
 ├── pyproject.toml
-├── panduan-install.md
+├── instruction.md
 ├── src/skillscout/
 │   ├── cli.py            # 対話型 CLI とサブコマンド
 │   ├── github_client.py  # GitHub REST API クライアント・キャッシュ・SHA 指定取得

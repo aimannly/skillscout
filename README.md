@@ -86,14 +86,14 @@ skillscout verify .
 skillscout remove nama-skill .
 ```
 
-Untuk panduan langkah demi langkah per masing-masing agent, lihat [panduan-install.md](panduan-install.md).
+Untuk panduan langkah demi langkah per masing-masing agent, lihat [instruction.md](instruction.md).
 
 ## Struktur Proyek
 
 ```text
 skillscout/
 ├── pyproject.toml
-├── panduan-install.md
+├── instruction.md
 ├── src/skillscout/
 │   ├── cli.py            # Antarmuka CLI interaktif dan subperintah
 │   ├── github_client.py  # Client GitHub REST API, cache lokal, dan unduhan berbasis commit SHA

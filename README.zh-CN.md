@@ -86,14 +86,14 @@ skillscout verify .
 skillscout remove skill-name .
 ```
 
-各 Agent 的详细配置步骤请参阅 [panduan-install.md](panduan-install.md)。
+各 Agent 的详细配置步骤请参阅 [instruction.zh-CN.md](instruction.zh-CN.md)。
 
 ## 项目结构
 
 ```text
 skillscout/
 ├── pyproject.toml
-├── panduan-install.md
+├── instruction.md
 ├── src/skillscout/
 │   ├── cli.py            # 交互式 CLI 与子命令入口
 │   ├── github_client.py  # GitHub REST API 客户端、本地缓存与 Commit SHA 下载

@@ -86,7 +86,7 @@ skillscout verify .
 skillscout remove skill-name .
 ```
 
-에이전트별 상세 가이드는 [panduan-install.md](panduan-install.md)를 참고하세요.
+에이전트별 상세 가이드는 [instruction.ko.md](instruction.ko.md)를 참고하세요.
 
 ## 개발 및 테스트
 
